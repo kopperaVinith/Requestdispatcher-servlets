@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                             https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0"
+         metadata-complete="false">
+
+    <servlet>
+        <servlet-name>InterestAmountCalculatorServlet</servlet-name>
+        <servlet-class>com.codegnan.app.javawebapp11.servlet.InterestAmountCalculatorServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>CentralGstCalculatorServlet</servlet-name>
+        <servlet-class>com.codegnan.app.javawebapp11.servlet.CentralGstCalculatorServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>StateGstCalculatorServlet</servlet-name>
+        <servlet-class>com.codegnan.app.javawebapp11.servlet.StateGstCalculatorServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>ServiceTaxCalculatorServlet</servlet-name>
+        <servlet-class>com.codegnan.app.javawebapp11.servlet.ServiceTaxCalculatorServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>RepayableLoanCalculatorServlet</servlet-name>
+        <servlet-class>com.codegnan.app.javawebapp11.servlet.RepayableLoanCalculatorServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>InterestAmountCalculatorServlet</servlet-name>
+        <url-pattern>/interestamount</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>CentralGstCalculatorServlet</servlet-name>
+        <url-pattern>/cgstamount</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>StateGstCalculatorServlet</servlet-name>
+        <url-pattern>/sgstamount</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>ServiceTaxCalculatorServlet</servlet-name>
+        <url-pattern>/servicetaxtamount</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>RepayableLoanCalculatorServlet</servlet-name>
+        <url-pattern>/repayableamount</url-pattern>
+    </servlet-mapping>
+
+
+</web-app>
